@@ -1,3 +1,5 @@
+> https://www.tutorialspoint.com
+
 # install
 
 `npm install -g typescript`
@@ -13,6 +15,7 @@
 
     tsc Test.ts
     node Test.js
+![](https://www.tutorialspoint.com/typescript/images/typescript_compiler.jpg)
 
 ## build-in types
 * number
@@ -295,3 +298,46 @@ except underscore, the dollar sign
     Hello 
     World 
     **Hello World**
+
+
+***
+
+# Classes
+* fileds
+* constructors
+* functions
+
+## creating instance objects
+## Accessing attributes and functions
+## Class inheritance
+* single
+* multiple
+* multi-level
+
+# Class inheritance and Methods overriding
+## the static keyword
+## The instanceof operator
+## Data Hiding
+* public
+* private
+* protected
+
+# Objects
+## TypeScript Type Template
+## Duck-typing
+
+# Namespaces
+## Defining a Namespace
+## Nested Namespaces
+
+# Modules
+## Internal Module
+### Internale Module Syntax(old)
+### NAmespace Syntax(New)
+## External Module
+
+# Ambients
+## Defining Ambients
+
+
+
