@@ -12,7 +12,7 @@
     git init
 
     git add <filename>
-    git commit -m "complete first line of dialogue"
+    git commit -m "complete first line of dialog"
     git log 
 
 ### rebase 
