@@ -103,3 +103,25 @@ origin/master 포인터의 위치를 최신 커밋으로 이동
 # A1. 다양한 환경에서 Git 사용하기
 # A2. 애플리케이션에 Git 넣기 
 # A3. Git 명령어
+
+# CRLF, LF
+## core.autocrlf
+윈도우는 CR/LF 사용, 맥과 리눅스는 LF 만 사용 
+
+    $ git config --global core.autocrlf true
+커밋할때 crlf 를 lf 로 변환해주고 체크아웃 할 때 lf 를 crlf 로 변환해주는 기능 
+
+    $ git config --global core.autocrlf input
+윈도에서는 crlf 사용, 맥/리눅스에서는 lf 사용 
+
+    $ git config --global core.whitespace trailing-space,space-before-tab,indent-with-non-tab
+git diff를 실행하면 컬러로 표시, 
+git apply 로 패치 적용할때도 이 설정 이용가능. 
+
+    $ git apply --whitespace=warn <patch>
+
+# 여러개의 git 저장소로 이루어진 프로젝트 관리
+> http://pseg.or.kr/pseg/index.php?mid=infouse&document_srl=7337&listStyle=viewer
+
+
+
