@@ -123,5 +123,27 @@ git apply 로 패치 적용할때도 이 설정 이용가능.
 # 여러개의 git 저장소로 이루어진 프로젝트 관리
 > http://pseg.or.kr/pseg/index.php?mid=infouse&document_srl=7337&listStyle=viewer
 
+    git clone c:\repo\projectrepo .
+    git submodule add c:\repo\subrepo subrepo 
+    git commit -m "add submodule"
+    git push
+
+    git clone --recurse-submodules c:\repo\projectrepo .
+
+    .git/config edit
+    [receive]
+        denyCurrentBranch = warn
+
+    git clone --recurse-submodules c:\repo\projectrepo .
+    git log 
+    # subrepo 의 해쉬 확인 
+
+    cd subrepo
+    git checkout hashcode~~~~~~~
+    cd ..
+    git commit -am "update subrepo version"
+    git push
+
+    git submodule update --recursive 
 
 
