@@ -35,3 +35,5 @@
     docker logs ${WORDPRESS_CONTAINER_ID}
     
     docker logs --tail 10 ${WORDPRESS_CONTAINER_ID}
+
+
