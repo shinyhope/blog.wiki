@@ -48,12 +48,20 @@ rebase 명령으로 한 브랜치에서 변경된 사항을 다른 브랜치에 
 	
 	$ git checkout iss53
 	Modify & commit
-	
+
+
+> -t : 원격저장소의 이름을 그대로 사용 	
+
     $ git checkout -t origin/hotfix
+
+> -b : 브랜치를 만들면서 체크아웃까지 한번에 
+
     $ git checkout -b hotfix origin/hotfix 
 
-> -b : 브랜치를 만들면서 해당 작업 트리로 checkout 까리 
-> -t : 원격저장소의 이름을 그대로 사용 
+> merge
+
+    $ git co develop
+    $ git merge hotfix
 
 ## Long-Running 브랜치
 개발 과정에서 필요한 용도에 따라 브랜치를 만들어 두고 계속 사용할 수 있다. 
@@ -150,5 +158,3 @@ git apply 로 패치 적용할때도 이 설정 이용가능.
     git push
 
     git submodule update --recursive 
-
-
