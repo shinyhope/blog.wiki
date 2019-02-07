@@ -1,1 +1,2 @@
-Welcome to the blog wiki!
+코딩 스타일 
+| https://www.php-fig.org/psr/
