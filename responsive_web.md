@@ -33,3 +33,6 @@ Responsive Web
 * float이후 문서흐름 제거하는데 사용하는데 속성은 3가지
 * 속성 : left| right | both
 * after 선택자는 부유를 제거하고 싶은 컨테이너에 적용.
+
+### flex
+### grid
