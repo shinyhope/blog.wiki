@@ -319,8 +319,23 @@ except underscore, the dollar sign
 ## The instanceof operator
 ## Data Hiding
 * public
+    a public data memner has universal accessibility.
+    data members in class are public by default.
 * private
+    private data members are accessible only within the class that defines these members.
+    If an external class member tries to access a private member, the compiler throws an error.
 * protected
+    a protected data member is accessible by the members within the same class as that of the former and also by the members of the child classes
+
+### example
+    class Encapsulate {
+      str:string = "hello"
+      private str2:string = "world"
+    }
+
+    var obj = new Encapsulate()
+    console.log(obj.str) //accessible
+    console.log(obj.str2) //compilation error 
 
 # Objects
 ## TypeScript Type Template
