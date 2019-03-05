@@ -36,3 +36,9 @@ Responsive Web
 
 ### flex
 ### grid
+
+## Images
+>  https://web.dev/fast/serve-responsive-images
+
+    <img src = "flower-large.jpg"srcset = "flower-small.jpg 480w, flower-large.jpg 1080w"sizes = "50vw">
+
